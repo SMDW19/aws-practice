@@ -1,6 +1,6 @@
-<mxfile host="app.diagrams.net">
+<mxfile host="app.diagrams.net" pages="2">
   <diagram name="ページ-1" id="l5Oxm4tvs3NxRVUwza_Y">
-    <mxGraphModel dx="1896" dy="1246" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -37,11 +37,11 @@
         <mxCell id="9VtOuX5PEVJ31MVsR624-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="" vertex="1">
           <mxGeometry height="90" width="220" x="125" y="430" as="geometry" />
         </mxCell>
-        <mxCell id="9VtOuX5PEVJ31MVsR624-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="DB&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-db-a&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.3.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="175" y="690" as="geometry" />
+        <mxCell id="9VtOuX5PEVJ31MVsR624-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="DB(Aurora MySQL)&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-db-a&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.3.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="175" y="690" as="geometry" />
         </mxCell>
-        <mxCell id="9VtOuX5PEVJ31MVsR624-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="アプリ&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-app-a&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.2.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="175" y="600" as="geometry" />
+        <mxCell id="9VtOuX5PEVJ31MVsR624-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="アプリ(ECS on Fargate)&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-app-a&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.2.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="175" y="600" as="geometry" />
         </mxCell>
         <mxCell id="9VtOuX5PEVJ31MVsR624-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;ALB・NAT GW&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-public-a&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.1.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="174" y="445" as="geometry" />
@@ -51,6 +51,245 @@
         </mxCell>
         <mxCell id="9VtOuX5PEVJ31MVsR624-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="&lt;font&gt;本社&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;10.0.0.0/16&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="550" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="eJ76OfY6GQdT7cQRrFc7-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="SNS" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="eJ76OfY6GQdT7cQRrFc7-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="SQS" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="eJ76OfY6GQdT7cQRrFc7-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Lambda" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="ページ-1のコピー" id="lwoReUUW00mTmbLuSGxQ">
+    <mxGraphModel dx="2122" dy="1466" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-0" />
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-1" parent="iYv0BESgTRfgsNdmwmpC-0" />
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-2" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="750" width="1160" x="30" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-2" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=14;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="619" width="680" x="74" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-4" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="" vertex="1">
+          <mxGeometry height="466" width="250" x="104" y="609" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-25" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="" vertex="1">
+          <mxGeometry height="220" width="220" x="120" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-3" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="リージョン&amp;nbsp;&lt;span style=&quot;color: rgb(31, 35, 40); font-family: &amp;quot;Mona Sans VF&amp;quot;, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans Backtick Fix&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;ap-northeast1&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="320" y="1169" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-6" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="&lt;font&gt;AZ&amp;nbsp;&lt;span style=&quot;color: rgb(31, 35, 40); font-family: &amp;quot;Mona Sans VF&amp;quot;, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans Backtick Fix&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;ap-northeast-1a&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="109" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-8" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fontSize=14;" value="&lt;font face=&quot;Helvetica&quot;&gt;VPC&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Helvetica&quot;&gt;172.16.0.0/16&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="347" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-10" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="プライベートサブネット" vertex="1">
+          <mxGeometry height="30" width="179" x="138.5" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-11" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="パブリックサブネット" vertex="1">
+          <mxGeometry height="30" width="179" x="139.5" y="619" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-12" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="" vertex="1">
+          <mxGeometry height="90" width="220" x="119" y="659" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-15" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;ALB・NAT GW&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-public-a&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.1.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="168" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-16" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="決算代行" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-17" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="&lt;font&gt;本社&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;10.0.0.0/16&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-18" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="SNS" vertex="1">
+          <mxGeometry height="60" width="120" x="950" y="779" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-19" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="SQS" vertex="1">
+          <mxGeometry height="60" width="120" x="950" y="869" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-20" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="Lambda" vertex="1">
+          <mxGeometry height="60" width="120" x="950" y="709" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-0" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="ユーザ" vertex="1">
+          <mxGeometry height="60" width="120" x="339" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-5" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="" vertex="1">
+          <mxGeometry height="466" width="250" x="467" y="609" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-6" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="&lt;font&gt;AZ&amp;nbsp;&lt;span style=&quot;color: rgb(31, 35, 40); font-family: &amp;quot;Mona Sans VF&amp;quot;, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, &amp;quot;Noto Sans Backtick Fix&amp;quot;, &amp;quot;Noto Sans&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;ap-northeast-1c&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="471" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-7" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="" vertex="1">
+          <mxGeometry height="220" width="220" x="482" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-8" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="プライベートサブネット" vertex="1">
+          <mxGeometry height="30" width="179" x="502.5" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-9" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="パブリックサブネット" vertex="1">
+          <mxGeometry height="30" width="179" x="502.5" y="619" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-10" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="" vertex="1">
+          <mxGeometry height="90" width="220" x="482" y="659" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-11" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="DB(Aurora MySQL)&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-db-c&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.30.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="532" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-12" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="アプリ(ECS on Fargate)&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-app-c&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.20.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="532" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-13" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;ALB・NAT GW&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-public-c&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.10.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="531" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-15" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fontSize=14;" value="ALB" vertex="1">
+          <mxGeometry height="50" width="133" x="344" y="659" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-18" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.342;entryY=0.058;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1;" target="iYv0BESgTRfgsNdmwmpC-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380.04" y="149" as="sourcePoint" />
+            <mxPoint x="380.00000000000006" y="549" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-19" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" source="djGNvFUfGzMGx0Rl3LEp-15" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.232;exitY=0.904;exitDx=0;exitDy=0;exitPerimeter=0;" target="iYv0BESgTRfgsNdmwmpC-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="640" as="sourcePoint" />
+            <mxPoint x="330" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-20" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" source="djGNvFUfGzMGx0Rl3LEp-15" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.774;exitY=0.926;exitDx=0;exitDy=0;exitPerimeter=0;" target="djGNvFUfGzMGx0Rl3LEp-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="425.07" y="648.8" as="sourcePoint" />
+            <mxPoint x="389.07" y="686.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-13" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="DB(Aurora MySQL)&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-db-a&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.3.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="169" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="iYv0BESgTRfgsNdmwmpC-14" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="アプリ(ECS on Fargate)&lt;br&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(30, 41, 59); font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;prod-app-a&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left; background-color: rgb(255, 255, 255); color: rgb(30, 41, 59);&quot;&gt;&lt;font color=&quot;#1e293b&quot; face=&quot;ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji&quot;&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;172.16.2.0/24&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="120" x="169" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-27" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="561" y="735" as="sourcePoint" />
+            <mxPoint x="562" y="816" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-28" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="197.5" y="735" as="sourcePoint" />
+            <mxPoint x="198.5" y="816" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-30" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" source="iYv0BESgTRfgsNdmwmpC-14" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="197.5" y="858.5" as="sourcePoint" />
+            <mxPoint x="198.5" y="939.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-31" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" source="iYv0BESgTRfgsNdmwmpC-13" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="iYv0BESgTRfgsNdmwmpC-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="951.3333333333333" as="sourcePoint" />
+            <mxPoint x="250" y="886" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-32" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560.5" y="886" as="sourcePoint" />
+            <mxPoint x="560" y="939.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-33" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620.5" y="940" as="sourcePoint" />
+            <mxPoint x="620.5" y="886" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-34" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" source="djGNvFUfGzMGx0Rl3LEp-12" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="619" y="789" as="sourcePoint" />
+            <mxPoint x="619" y="735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-35" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="263" y="814.5" as="sourcePoint" />
+            <mxPoint x="260" y="733.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-39" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" source="iYv0BESgTRfgsNdmwmpC-8" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;strokeWidth=1;exitX=0.66;exitY=0.061;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.7;entryY=0.967;entryDx=0;entryDy=0;entryPerimeter=0;" target="djGNvFUfGzMGx0Rl3LEp-0" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420.04" y="149" as="sourcePoint" />
+            <mxPoint x="420" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-40" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fontSize=14;" value="IGW" vertex="1">
+          <mxGeometry height="50" width="133" x="344" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-41" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="740" as="sourcePoint" />
+            <mxPoint x="570" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-42" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="740" as="sourcePoint" />
+            <mxPoint x="570" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-44" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="740" as="sourcePoint" />
+            <mxPoint x="570" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-45" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.271;entryY=0.02;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="580" as="sourcePoint" />
+            <mxPoint x="390.0030000000001" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-46" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" source="iYv0BESgTRfgsNdmwmpC-2" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;strokeWidth=1;exitX=0.517;exitY=0.258;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420" y="660" as="sourcePoint" />
+            <mxPoint x="425.57734204793064" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-47" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="740" as="sourcePoint" />
+            <mxPoint x="570" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-48" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="740" as="sourcePoint" />
+            <mxPoint x="570" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-49" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="740" as="sourcePoint" />
+            <mxPoint x="570" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-50" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="780" as="sourcePoint" />
+            <mxPoint x="570" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-51" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="780" as="sourcePoint" />
+            <mxPoint x="570" y="730" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
