@@ -65,7 +65,7 @@
     </mxGraphModel>
   </diagram>
   <diagram name="ページ-1のコピー" id="lwoReUUW00mTmbLuSGxQ">
-    <mxGraphModel dx="1853" dy="708" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2328" dy="1037" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="iYv0BESgTRfgsNdmwmpC-0" />
         <mxCell id="iYv0BESgTRfgsNdmwmpC-1" parent="iYv0BESgTRfgsNdmwmpC-0" />
@@ -495,6 +495,9 @@
         </mxCell>
         <mxCell id="djGNvFUfGzMGx0Rl3LEp-143" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#CCFFFF;" value="2-4" vertex="1">
           <mxGeometry height="21.82" width="49.69" x="809.9999999999999" y="1023.78" as="geometry" />
+        </mxCell>
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-145" parent="iYv0BESgTRfgsNdmwmpC-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="※2-1~7&lt;div&gt;本社の管理画面の接続は、ALBでリスナー・&lt;/div&gt;&lt;div&gt;ルーティングルールで&lt;/div&gt;&lt;div&gt;接続元の&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;本社のグローバル IP（203.0.113.0/28）&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;からのみ&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: normal;&quot;&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;許可するよう設定する&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="129.04" width="159.27" x="581" y="933.4000000000001" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
