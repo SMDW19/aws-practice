@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="ページ-1" id="lwoReUUW00mTmbLuSGxQ">
-    <mxGraphModel dx="2888" dy="1232" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2407" dy="944" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="iYv0BESgTRfgsNdmwmpC-0" />
         <mxCell id="iYv0BESgTRfgsNdmwmpC-1" parent="iYv0BESgTRfgsNdmwmpC-0" />
@@ -314,7 +314,7 @@
         <mxCell id="djGNvFUfGzMGx0Rl3LEp-100" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#FFCCCC;" value="14" vertex="1">
           <mxGeometry height="21.82" width="25.6" x="749.66" y="815" as="geometry" />
         </mxCell>
-        <mxCell id="djGNvFUfGzMGx0Rl3LEp-101" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#FFCCCC;" value="14" vertex="1">
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-101" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#FFCCCC;" value="15" vertex="1">
           <mxGeometry height="21.82" width="25.6" x="690" y="430" as="geometry" />
         </mxCell>
         <mxCell id="djGNvFUfGzMGx0Rl3LEp-102" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#E5CCFF;" value="15" vertex="1">
@@ -438,9 +438,6 @@
             <mxPoint x="564.4944499999998" y="320.0035600000001" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="djGNvFUfGzMGx0Rl3LEp-154" edge="1" parent="iYv0BESgTRfgsNdmwmpC-1" source="djGNvFUfGzMGx0Rl3LEp-137" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="djGNvFUfGzMGx0Rl3LEp-137">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="djGNvFUfGzMGx0Rl3LEp-160" parent="iYv0BESgTRfgsNdmwmpC-1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;" value="CloudFront" vertex="1">
           <mxGeometry height="79.64" width="159.27" x="566.6" y="260" as="geometry" />
         </mxCell>
@@ -459,7 +456,7 @@
         <mxCell id="djGNvFUfGzMGx0Rl3LEp-163" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#FFCCCC;" value="１" vertex="1">
           <mxGeometry height="21.82" width="25.6" x="590" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="djGNvFUfGzMGx0Rl3LEp-164" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#FFCCCC;" value="14" vertex="1">
+        <mxCell id="djGNvFUfGzMGx0Rl3LEp-164" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#FFCCCC;" value="16" vertex="1">
           <mxGeometry height="21.82" width="25.6" x="690" y="190" as="geometry" />
         </mxCell>
         <mxCell id="djGNvFUfGzMGx0Rl3LEp-165" parent="iYv0BESgTRfgsNdmwmpC-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#FFE599;" value="1-2" vertex="1">
